@@ -1,34 +1,38 @@
 ---
 title: Peruskurssit
-subtitle: '2026'
+subtitle: '2027'
 position: 1
 background_image: https://www.datocms-assets.com/4316/1554774410-bokken.jpg?auto=compress
 layout: page
 ---
 
+Kevään peruskurssit alkavat tammikkuussa 2027 
+
 <!--
-Syksyn peruskurssit ovat alkaneet, seuraavat kurssit alkavat helmikuussa 2026.
+ovat alkaneet, seuraavat kurssit alkavat syyskuussa 2026.
 
 [Ilmoita kiinnostuksestasi täyttämällä Google forms lomake](https://forms.gle/KjfuR15dSe2AGaCFA). Lähetämme kertaluontoisen muistutuksen ja tiedon seuraavasta peruskurssiajankohdasta kun päivämäärät varmistuvat.
+
+
+Seuraavat peruskurssit alkavat elokuussa 2026! Ilmoittaudu nyt: [https://www.suomisport.fi/events/79518626-5f34-4fb7-86bd-9f9ce6681e28](https://www.suomisport.fi/events/79518626-5f34-4fb7-86bd-9f9ce6681e28)
+
+Kendon peruskurssi järjestetään seitsemän kerran intensiivikurssina; iaidon ja jodon peruskurssit kestävät lokakuun loppuun. Kaikkien peruskurssien päätteeksi järjestetään vyökoe eli graduointi, jossa suoritettavan 6.kyu:n vyöarvon jälkeen pääsee osallistumaan kaikkiin lajin harjoituksiin.
 -->
-Seuraavat peruskurssit alkavat tammikuussa 2026!
-
-Kendon peruskurssi järjestetään seitsemän kerran intensiivikurssina; iaidon ja jodon peruskurssit kestävät huhtikuun loppuun. Kaikkien peruskurssien päätteeksi järjestetään vyökoe eli graduointi, jossa suoritettavan 6.kyu:n vyöarvon jälkeen pääsee osallistumaan kaikkiin lajin harjoituksiin.
-
 
 ### Missä ja koska?
-- **Kendo**: 
-	- Aika: lauantai klo 12-14, 17.1.-28.2.2026
-	- Paikka: Omnia Leppävaara 
-	- Ohjaaja: Raimo Nikkilä, 2.dan
+	
 - **Iaido**: 
-	- Aika: maanantai klo 19:30-21:00, 19.1.2026 alkaen
+	- Aika: maanantaisin 18.1.2027 alkaen, Kilon koulu klo 19:30–21:00.
 	- Paikka: Kilon koulu,
-	- Ohjaaja: Kari Häyrinen, 4.dan
+	
 - **Jodo**: 
-	- Aika: torstai klo 19:00-20:30, 15.1.2026 alkaen
+	- Aika: torstaisin 21.1.2027 alkaen, Lintuvaaran koulu klo 19:00–20:30.
 	- Paikka: Lintuvaaran koulu
-	- Ohjaaja: Konrad Okrój, 3.dan
+
+- **Kendo**: 
+	- Aika: seitsemän lauantaita 23.1.2027 alkaen, Ruusutorpan koulu klo 14:00-16:00
+	- Paikka: Ruusutorpan koulu
+	
 
 Tarkemmat saapumistiedot ja ohjeet lähetetään ilmoittautuneille ennen ensimmäistä  harjoitusta.
 
@@ -51,7 +55,7 @@ Ilmoittautumista varten tarvitset tunnukset SuomiSport-palveluun: https://info.s
 Varsinainen ilmoittautuminen on kaksiosainen, koska peruskurssille tarvitaan liiton peruskurssilisenssi: 
 
 **Hanki ensi Kendoliiton (FKA) peruskurssilisenssi** 
-**HUOM! Vuoden 2026 lisenssi on mahdollista ostaa vasta tammikuussa!**
+**HUOM! Vuoden 2027 lisenssi on mahdollista ostaa vasta tammikuussa!**
 1. Mene SuomiSportissa [lisenssin ostoon](https://www.suomisport.fi/purchase/licence)
 2. Etsi tuote "*Lisenssi/pelipassi tai vakuutuksellinen lisenssi/pelipassi*"
 3. Valitse laji: *iaido*, *jodo* tai *kendo* (ensimmäinen laji/lisenssi riittää, vaikka osallistuisit monelle kurssille)
@@ -59,7 +63,7 @@ Varsinainen ilmoittautuminen on kaksiosainen, koska peruskurssille tarvitaan lii
 5.  Tarkemmat ohjeet löydät [täältä](http://kendoliitto.fi/jasenille/maksut/)
 
 **Ilmoittaudu sitten Lebudon peruskurssille**
-- Mene SuomiSportissa [peruskurssi-ilmoittautumiseen](https://www.suomisport.fi/events/7761c971-efd8-48ca-aa18-231f4b9c032b)
+- Mene SuomiSportissa [peruskurssi-ilmoittautumiseen](https://www.suomisport.fi/events/dd194bfe-23d4-48d9-a109-351077746fc9)
 - Ilmoittaudu haluamillesi peruskursseille
 
 
@@ -73,30 +77,34 @@ Nähdään peruskurssilla!
 <hr>
 
 
-<!--
-Interested in our courses? [Fill out our interest form to let us know!](https://forms.gle/KjfuR15dSe2AGaCFA) We will send out a reminder email closer to the beginner's courses with info on when the next courses start.
--->
 
 ## Beginner's courses 2026
 
-The next beginner's courses  start in January 2026! Teaching is given also in English when needed!
+The next beginner's courses  start in January 2027! Teaching is given also in English when needed. Register now: [https://www.suomisport.fi/events/dd194bfe-23d4-48d9-a109-351077746fc9](https://www.suomisport.fi/events/dd194bfe-23d4-48d9-a109-351077746fc9)
 
-The basic course in kendo will be held as a seven-session intensive course; the courses in iaido and jōdo will last until the end of April. At the end of all beginner's courses, there will be a belt test, or grading, where after completing the 6th kyu lebel, you will be able to participate in all types of training.
+<!--
+
+Interested in our courses? [Fill out our interest form to let us know!](https://forms.gle/KjfuR15dSe2AGaCFA) We will send out a reminder email closer to the beginner's courses with info on when the next courses start.
+
+-->
+
+The basic course in kendo will be held as a seven-session intensive course; the courses in iaido and jōdo will last until the end of May. At the end of all beginner's courses, there will be a belt test, or grading, where after completing the 6th kyu lebel, you will be able to participate in all types of training.
 
 
 ### Where and when?
-- **Kendo**:
-	- Time: Saturdays at 12-14. January 17 to February 28, 2026
-	- Location: Omnia Leppävaara 
-	- Instructor: Raimo Nikkilä, 2.dan
+	
 - **Iaido**:
-	- Time: Mondays 19:30-21:00, starting January 19, 2026
+	- Time: Mondays starting on 18.1.2027, Kilon koulu at 19:30–21:00.
 	- Location: Kilo School
-	- Instructor: Kari Häyrinen, 4.dan
+	
 - **Jodo**:
-	- Time: Thursdays at 19-20:30, starting January 15, 2026
+	- Time: Thursdays starting on 21.1.2027, Lintuvaaran koulu at 19:00–20:30.
 	- Location: Lintuvaara School
-	- Instructor: Konrad Okrój, 3rd dan
+
+- **Kendo**:
+	- Time: seven Saturdays starting on 23.1.2027, Ruusutorpan koulu at 14:00-16:00
+	- Location: Ruusutorpan koulu
+
 
 More detailed arrival information and instructions will be sent for the registered before the first  practice session.
 
@@ -119,7 +127,7 @@ To register, you need a SuomiSport account: https://info.suomisport.fi/
 The actual registration is in two parts, because the Kendo Association lisense is needed for the beginner's course:
 
 **Obtain a basic course license from the Kendō Association (FKA)**
-**NOTE! Licence for 2026 will be available in January 2026!**
+**NOTE! Licence for 2027 will be available in January 2027!**
 1. Go to SuomiSport and [purchase a license](https://www.suomisport.fi/purchase/licence)
 2. Search for the product "*License/game pass or license/game pass with insurance*"
 3. Select the sport: *iaido*, *jodo* or *kendo* (the first sport/license is sufficient, even if you participate in multiple courses)
@@ -127,7 +135,7 @@ The actual registration is in two parts, because the Kendo Association lisense i
 5. More detailed instructions can be found [here](http://kendoliitto.fi/jasenille/maksut/)
 
 **Then register for the Lebudo basic course**
-1. Go to SuomiSport [basic course registration](https://www.suomisport.fi/events/7761c971-efd8-48ca-aa18-231f4b9c032b)
+1. Go to SuomiSport [basic course registration](https://www.suomisport.fi/events/dd194bfe-23d4-48d9-a109-351077746fc9)
 2. Register for the basic courses you want to take
 
 
